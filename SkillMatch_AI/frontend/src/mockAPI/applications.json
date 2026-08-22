@@ -1,0 +1,24 @@
+{
+    "applications": [
+        {
+            "id": "APP-1001",
+            "candidateId": "CAND-001",
+            "jobId": "JOB-101",
+            "jobTitle": "Backend Developer",
+            "company": "TechCorp",
+            "status": "Under Review",
+            "interviewStatus": "Not Scheduled",
+            "appliedDate": "2023-11-20"
+        },
+        {
+            "id": "APP-1002",
+            "candidateId": "CAND-001",
+            "jobId": "JOB-102",
+            "jobTitle": "Frontend Engineer",
+            "company": "Amazon",
+            "status": "Shortlisted",
+            "interviewStatus": "Interview Scheduled",
+            "appliedDate": "2023-11-18"
+        }
+    ]
+}

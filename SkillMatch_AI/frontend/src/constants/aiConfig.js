@@ -1,0 +1,4 @@
+export const AI_CONFIG = {
+    INTERVIEW_THRESHOLD: 70,
+    MAX_INTERVIEW_ATTEMPTS: 3
+};

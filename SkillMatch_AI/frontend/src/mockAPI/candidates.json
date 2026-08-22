@@ -1,0 +1,70 @@
+[
+    {
+        "id": 1,
+        "name": "Sarah Connor",
+        "role": "Frontend Developer",
+        "appliedRole": "Senior Frontend Engineer",
+        "experience": "5 years",
+        "skills": [
+            "React",
+            "JavaScript",
+            "Tailwind CSS",
+            "TypeScript"
+        ],
+        "matchScore": 92,
+        "resumeScore": 85,
+        "status": "AI Screened",
+        "email": "sarah.c@sky.net"
+    },
+    {
+        "id": 2,
+        "name": "John Smith",
+        "role": "Backend Engineer",
+        "appliedRole": "Node.js Developer",
+        "experience": "4 years",
+        "skills": [
+            "Node.js",
+            "Python",
+            "PostgreSQL",
+            "Docker"
+        ],
+        "matchScore": 88,
+        "resumeScore": 81,
+        "status": "AI Screened",
+        "email": "john.smith@example.com"
+    },
+    {
+        "id": 3,
+        "name": "Elena Rodriguez",
+        "role": "Full Stack Developer",
+        "appliedRole": "Junior Full Stack",
+        "experience": "2 years",
+        "skills": [
+            "React",
+            "Express",
+            "MongoDB",
+            "CSS"
+        ],
+        "matchScore": 76,
+        "resumeScore": 72,
+        "status": "Applied",
+        "email": "elena.r@dev.io"
+    },
+    {
+        "id": 4,
+        "name": "Marcus Aurelius",
+        "role": "DevOps Engineer",
+        "appliedRole": "SRE Specialist",
+        "experience": "8 years",
+        "skills": [
+            "Kubernetes",
+            "AWS",
+            "Terraform",
+            "Go"
+        ],
+        "matchScore": 95,
+        "resumeScore": 90,
+        "status": "AI Screened",
+        "email": "marcus.a@stoic.com"
+    }
+]

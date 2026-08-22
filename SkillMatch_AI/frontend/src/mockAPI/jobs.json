@@ -1,0 +1,31 @@
+[
+    {
+        "id": "job_001",
+        "title": "Senior Frontend Engineer",
+        "company": "TechStart India",
+        "location": "Bangalore, KA",
+        "salary": "₹15L - ₹22L",
+        "experience": "3+ years",
+        "requiredSkills": [
+            "React",
+            "TypeScript",
+            "Tailwind CSS"
+        ],
+        "description": "We are looking for an experienced Frontend developer to lead our UI architecture for the next-gen Indian fintech platform."
+    },
+    {
+        "id": "job_002",
+        "title": "Full Stack Developer",
+        "company": "InnovateHub Mumbai",
+        "location": "Mumbai, MH",
+        "salary": "₹12L - ₹18L",
+        "experience": "2+ years",
+        "requiredSkills": [
+            "Node.js",
+            "Express",
+            "MongoDB",
+            "React"
+        ],
+        "description": "Join our dynamic team in Mumbai to build scalable web applications."
+    }
+]

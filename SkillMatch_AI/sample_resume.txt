@@ -1,0 +1,16 @@
+John Doe
+Email: john.doe@example.com
+Phone: +1 234 567 890
+
+Summary:
+Experienced Software Engineer with a strong background in web development and machine learning.
+
+Skills:
+Python, JavaScript, React, SQL, Machine Learning, AWS, Docker
+
+Experience:
+- Senior Developer at Tech Solutions (2020 - Present)
+- Frontend Developer at Web Innovators (2018 - 2020)
+
+Education:
+B.Tech in Computer Science from XYZ University

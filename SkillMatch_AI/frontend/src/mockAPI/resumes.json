@@ -1,0 +1,34 @@
+[
+    {
+        "id": "res_001",
+        "candidateId": "cand_001",
+        "parsedData": {
+            "name": "Alice Smith",
+            "skills": [
+                "React",
+                "JavaScript",
+                "Tailwind CSS",
+                "Node.js"
+            ],
+            "education": "B.Tech Computer Science",
+            "experience": "2 years as Frontend Developer"
+        },
+        "aiScore": 88
+    },
+    {
+        "id": "res_002",
+        "candidateId": "cand_002",
+        "parsedData": {
+            "name": "Bob Johnson",
+            "skills": [
+                "Python",
+                "Machine Learning",
+                "SQL",
+                "AWS"
+            ],
+            "education": "MS Data Science",
+            "experience": "3 years as Data Scientist"
+        },
+        "aiScore": 92
+    }
+]

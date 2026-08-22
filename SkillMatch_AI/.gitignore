@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables & Sensitive Keys
+.env
+.env.*
+!.env.example
+firebase-service-key.json
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Uploads & Generated files
+uploads/
+certificates/*.pdf
+certificates/*.png
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

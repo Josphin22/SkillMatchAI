@@ -1,0 +1,15 @@
+flask
+flask-cors
+spacy
+PyPDF2
+python-docx
+bcrypt
+python-dotenv
+PyJWT
+firebase-admin
+qrcode
+reportlab
+Pillow
+scikit-learn
+pymysql
+cryptography

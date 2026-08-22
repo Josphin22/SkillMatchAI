@@ -1,0 +1,15 @@
+{
+    "interviews": [
+        {
+            "id": "INT-1001",
+            "applicationId": "APP-1002",
+            "candidateId": "CAND-001",
+            "status": "Completed",
+            "technicalScore": 82,
+            "communicationScore": 78,
+            "logicScore": 85,
+            "aiVerdict": "Strong Candidate",
+            "date": "2023-11-24"
+        }
+    ]
+}
